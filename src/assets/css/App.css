@@ -1,0 +1,127 @@
+ .App {
+ }
+
+ .hamburger{
+  display: none;
+ }
+
+ .container-flex{
+  display: flex;
+  justify-content: space-around;
+  padding: 80px;
+  margin: 0;
+  align-items: center;
+  color:#454545;
+}
+.banner-div{
+  padding-top:15rem ;
+
+}
+
+.container-flex h1{
+  font-family: "Special Gothic Expanded One", sans-serif;
+  text-transform: uppercase;
+}
+.banner-div .container-child1 img{
+  justify-content: center;
+  align-items: center;
+  max-width: 500px;
+  min-width: 300px;
+}
+.record-card, .plugin-div{
+  height: 350px;
+  border:2px solid rgb(228, 230, 231);
+  border-radius: 30px;
+  padding: 0 30px 0px 30px;
+  box-shadow: 0 0 20px 5px rgb(228, 230, 231);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.record-card{
+  width: 300px;
+
+}
+.container-child2::before{
+  content:"";
+  display: block;
+  width: 180px;
+  height: 180px;
+  background: url('../img/video1.png');
+  background-size: cover;
+  margin-left: 90%;
+}
+
+.btn, .record-btn, .integrate-btn {
+  background-color: #5794ff;
+  width: 155px;
+  height: 65px;
+  padding: 15px;
+  font-size: 14px;
+  font-weight: bold;
+  border:1px solid #5794ff;
+  color:white;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.center{
+  text-align: center;
+}
+
+
+.easy-to-use h2, .container-stack h1{
+  font-family: "Special Gothic Expanded One", sans-serif;
+  color:#454545
+}
+.container-stack .container-flex .container-child{
+  padding:10px;
+  flex:1 1 30%;
+ 
+}
+.plugin-session{
+  background-color:#f8f9f9 ;
+}
+
+.plugin-session .plugin-div{
+  max-width: 500px;
+  justify-content: center;
+   align-items: center;
+}
+
+.pluggin-div div img{
+  min-width: 350px;
+}
+.newsletter-div{
+  overflow:hidden;
+  flex-wrap: wrap;
+  text-align: center;
+
+}
+.newsletter-texts{
+  width: 40%;
+    text-align: center;
+
+}
+.newsletter-form{
+  display: flex;
+  width: 60%;
+  max-width: 400px;
+}
+.newsletter-input{
+  border-radius:20px;
+  padding: 10px;
+  border:1px solid #d5d0d0;
+  width:100%;
+}
+.newsletter-input:active{
+  border:1px solid #d5d0d0;
+}
+.newsletter-button{
+  margin:8px;
+  height:50px;
+  border-radius:20px;
+  margin-left: -40%;
+}

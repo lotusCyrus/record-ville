@@ -1,0 +1,122 @@
+@media (min-width:0px) and (max-width:545px){
+     .banner-div img{
+  width: 100% !important;
+ }
+ .newsletter-form{
+   width: 100% !important;
+ }
+
+ .plugin-session div img{
+    width:100% !important ;
+ }
+ .plugin-div{
+      padding: 50px 30px;
+
+ }
+}
+@media(max-width:700px){
+ .container-child{
+    text-align: center ;
+ }
+ .banner-div{
+    text-align: center;
+ }
+ .newsletter-input{
+    font-size: 10px;
+ }
+ .newsletter-button{
+      width: 100px ;
+      height: 45px;
+      padding: 2px ;
+      font-size: 12px;
+      margin-left: -45%;
+
+ }
+
+
+
+}
+@media (min-width:0px) and (max-width:1119px)
+{ 
+    .banner-div, .plugin-session, .newsletter-div {
+     flex-direction: column;
+}
+
+.banner-div .container-child2::before{
+    margin-left: 40%;
+}
+   .easy-to-use .container-flex{
+    flex-wrap: wrap;
+   }
+   .newsletter-div{
+    text-align: center;
+   
+   }
+   .newsletter-texts, .newsletter-form{
+     width:80%;  
+   }
+    
+
+}
+@media (min-width:0px) and (max-width:1120px)
+{
+  
+    .navbar{
+        gap:5rem;
+
+    }
+    .nav-links{
+        display:none !important;
+    }
+    .auth-section{
+        display: none !important;
+    }
+   
+.hamburger{
+    display: flex !important;
+    flex-direction: column;
+    gap:5px;
+}
+.hamburger-line{
+   width:30px;
+   border:0.3px solid black
+}
+
+.active{
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center !important;
+    align-items: center !important;
+    gap:5rem;
+    top:0;
+}
+.navbar-active{
+        flex-direction: column;
+        height: 100%;
+        gap:2rem;
+       justify-content: center !important;
+       align-items: center !important;
+    }
+.navbar-active ul{
+    margin-left: -40px !important;
+ }
+ .footer-wrap{
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+}
+ .footer-menu , .footer-menu-list 
+{
+  flex-direction: column;
+}
+
+}
+@media (min-width: 1001px) and (max-width: 1450px) {
+
+    .navbar ul li{
+     padding:0 0.1rem ;
+    }   
+    .container-child2::before{
+      margin-left: 70%;
+    }
+}

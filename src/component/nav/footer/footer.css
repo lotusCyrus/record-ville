@@ -1,0 +1,24 @@
+.footer{
+ padding:30px 100px 30px 100px  ;
+ font-size: 20px;
+ background-color: #54616c;
+ color:#ffffff;
+
+}
+.flex-wrap{
+margin: auto; 
+}
+.footer-menu{
+    display:flex;
+    justify-content: space-between;
+}
+.footer-menu-list{
+    display: flex;
+    align-items: center;
+    padding: 25px;
+}
+.footer-menu-list span{
+    padding:0 30px;
+    font-size: 26px;
+    font-weight: 450;
+}

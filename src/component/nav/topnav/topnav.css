@@ -1,0 +1,61 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem 0rem 2rem 0;
+    font-size:20px;
+    color: #3e3d3d;
+    background-color: #f8f9f9;
+    font-weight:500;
+    box-shadow: 0px 0px 3px 0 lightblue;
+    position: fixed;
+    width: 100%;
+}
+
+.navbar .logo{
+     cursor: pointer;
+     font-weight: 660;
+     line-height: 50px;
+}
+
+.navbar ul{   
+    display: flex;
+    list-style-type: none;
+   
+}
+.navbar ul li{
+    padding:0 0.5rem ;
+}
+.navbar ul li a{
+    text-decoration: none;
+    cursor: pointer;
+    padding:15px 30px ;
+    color: #3e3d3d;
+
+}
+.auth-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar ul li a:hover, .auth-section button:hover{
+    background-color: #e6e1e1;
+    border-radius: 30px;
+}
+.auth-section button{
+  padding: 20px 30px;
+  border-radius: 30px;
+  font-size: 18px;
+  color: #4d4d4d;
+  font-weight: bold;
+  cursor: pointer;
+  border:none;
+}
+.auth-section .login-btn{
+    background:none;
+}
+.hamburger{
+    display: none;
+    
+}
